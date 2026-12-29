@@ -1,4 +1,4 @@
-# Boring Notch - Pedro Edition
+# Insight Notch
 
 Sanitized public derivative of [Boring Notch](https://github.com/TheBoredTeam/boring.notch),
 built on the v2.7.3 codebase and kept under the original GPLv3 license.
